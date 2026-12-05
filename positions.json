@@ -1,1 +1,14 @@
-{}
+{
+  "SPY": {
+    "name": "S&P 500 지수 ETF",
+    "entry_date": "2026-12-05",
+    "entry_price": 728.08,
+    "highest_price": 728.08,
+    "stop_loss": 693.83,
+    "target_1": 767.01,
+    "target_2": 790.36,
+    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
+    "weight_pct": 40,
+    "extended_once": false
+  }
+}
