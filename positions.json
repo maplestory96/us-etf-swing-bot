@@ -11,18 +11,6 @@
     "weight_pct": 40,
     "extended_once": false
   },
-  "XLF": {
-    "name": "금융주 섹터 ETF",
-    "entry_date": "2026-12-11",
-    "entry_price": 54.67,
-    "highest_price": 54.67,
-    "stop_loss": 52.47,
-    "target_1": 57.17,
-    "target_2": 58.68,
-    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
-    "weight_pct": 70,
-    "extended_once": false
-  },
   "XLV": {
     "name": "헬스케어 섹터 ETF",
     "entry_date": "2026-12-11",
@@ -33,6 +21,30 @@
     "target_2": 192.84,
     "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
     "weight_pct": 70,
+    "extended_once": false
+  },
+  "DIA": {
+    "name": "다우존스 30 지수 ETF",
+    "entry_date": "2026-12-12",
+    "entry_price": 490.21,
+    "highest_price": 490.21,
+    "stop_loss": 472.82,
+    "target_1": 509.97,
+    "target_2": 521.82,
+    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
+    "weight_pct": 70,
+    "extended_once": false
+  },
+  "XLE": {
+    "name": "에너지 섹터 ETF",
+    "entry_date": "2026-12-12",
+    "entry_price": 58.82,
+    "highest_price": 58.82,
+    "stop_loss": 56.02,
+    "target_1": 62.0,
+    "target_2": 63.91,
+    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
+    "weight_pct": 40,
     "extended_once": false
   }
 }
