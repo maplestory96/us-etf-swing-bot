@@ -1,48 +1,12 @@
 {
-  "SPY": {
-    "name": "S&P 500 지수 ETF",
-    "entry_date": "2026-12-05",
-    "entry_price": 728.08,
-    "highest_price": 728.08,
-    "stop_loss": 693.83,
-    "target_1": 767.01,
-    "target_2": 790.36,
-    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
-    "weight_pct": 40,
-    "extended_once": false
-  },
-  "XLE": {
-    "name": "에너지 섹터 ETF",
-    "entry_date": "2026-12-16",
-    "entry_price": 58.28,
-    "highest_price": 58.28,
-    "stop_loss": 55.51,
-    "target_1": 61.42,
-    "target_2": 63.31,
-    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
-    "weight_pct": 70,
-    "extended_once": false
-  },
-  "USO": {
-    "name": "WTI 원유 선물 ETF",
-    "entry_date": "2026-12-16",
-    "entry_price": 129.57,
-    "highest_price": 129.57,
-    "stop_loss": 120.42,
-    "target_1": 139.97,
-    "target_2": 146.21,
-    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
-    "weight_pct": 70,
-    "extended_once": false
-  },
-  "XLV": {
-    "name": "헬스케어 섹터 ETF",
-    "entry_date": "2026-12-16",
-    "entry_price": 178.4,
-    "highest_price": 178.4,
-    "stop_loss": 171.54,
-    "target_1": 186.19,
-    "target_2": 190.87,
+  "XLF": {
+    "name": "금융주 섹터 ETF",
+    "entry_date": "2026-12-17",
+    "entry_price": 52.81,
+    "highest_price": 52.81,
+    "stop_loss": 50.85,
+    "target_1": 55.04,
+    "target_2": 56.38,
     "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
     "weight_pct": 70,
     "extended_once": false
