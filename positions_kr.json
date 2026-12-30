@@ -10,5 +10,17 @@
     "strategy": "💎 [K-원자재/매크로 과매도 반등 타점 포착]",
     "weight_pct": 70,
     "extended_once": false
+  },
+  "305540.KS": {
+    "name": "TIGER 2차전지테마",
+    "entry_date": "2026-12-30",
+    "entry_price": 17275.0,
+    "highest_price": 17275.0,
+    "stop_loss": 16670.0,
+    "target_1": 18139.0,
+    "target_2": 19002.0,
+    "strategy": "⚡ [K-볼린저 수축 돌파 매수 타점 포착]",
+    "weight_pct": 70,
+    "extended_once": false
   }
 }
