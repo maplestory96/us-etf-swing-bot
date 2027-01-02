@@ -35,16 +35,28 @@
     "weight_pct": 45,
     "extended_once": false
   },
-  "TMF": {
-    "name": "미국 장기국채 3배 레버리지 ETF",
-    "entry_date": "2027-01-01",
-    "entry_price": 27.03,
-    "highest_price": 27.03,
-    "stop_loss": 25.71,
-    "target_1": 28.53,
-    "target_2": 29.44,
+  "XLF": {
+    "name": "금융주 섹터 ETF",
+    "entry_date": "2027-01-02",
+    "entry_price": 54.9,
+    "highest_price": 54.9,
+    "stop_loss": 53.5,
+    "target_1": 56.49,
+    "target_2": 57.44,
     "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
-    "weight_pct": 40,
+    "weight_pct": 70,
+    "extended_once": false
+  },
+  "XLY": {
+    "name": "임의소비재 섹터 ETF",
+    "entry_date": "2027-01-02",
+    "entry_price": 116.83,
+    "highest_price": 116.83,
+    "stop_loss": 113.22,
+    "target_1": 120.94,
+    "target_2": 123.4,
+    "strategy": "💎 [매수-과매도반등: 단기 급락 스나이핑]",
+    "weight_pct": 70,
     "extended_once": false
   }
 }
